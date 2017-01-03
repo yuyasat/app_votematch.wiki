@@ -1,2 +1,2 @@
 Welcome to the app_votematch wiki!
-- [Information]()
+- [Information](https://github.com/yuyataki/app_votematch/wiki/Information)
