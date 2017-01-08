@@ -11,3 +11,9 @@ Default output format [None]: json
 cat ~/.aws/config
 cat ~/.aws/credentials
 ```
+
+### Setup eb cli to MacOS -> [More Info](http://docs.aws.amazon.com/ja_jp/elasticbeanstalk/latest/dg/eb-cli3-install-osx.html)
+```
+brew install awsebcli
+eb --version
+```
