@@ -63,4 +63,23 @@ Select a keypair.
 1) yourvotes
 2) [ Create new KeyPair ]
 (default is 2): 1
+
+$ cat .elasticbeanstalk/config.yml
+```
+- When the rails application connects RDS, the environmental values must be set and the configure must be written in config/database.yml.
+```
+eb setenv RDS_DB_NAME=ebdb
+eb setenv RDS_USERNAME=***********
+eb setenv RDS_PASSWORD=***********
+eb setenv RDS_HOSTNAME=***********.rds.amazonaws.com
+eb setenv RDS_PORT=****
+```
+```
+production:
+  <<: *default
+  database: <%= ENV['RDS_DB_NAME'] %>
+  username: <%= ENV['RDS_USERNAME'] %>
+  password: <%= ENV['RDS_PASSWORD'] %>
+  host: <%= ENV['RDS_HOSTNAME'] %>
+  port: <%= ENV['RDS_PORT'] %>
 ```
