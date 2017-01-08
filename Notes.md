@@ -6,7 +6,7 @@ AWS Secret Access Key [None]: **********************
 Default region name [None]: ap-northeast-1
 Default output format [None]: json
 ```
-- after set configures, the value can be checked these command.
+- After set configures, the value can be checked by using these commands.
 ```
 cat ~/.aws/config
 cat ~/.aws/credentials
