@@ -68,11 +68,7 @@ $ cat .elasticbeanstalk/config.yml
 ```
 - When the rails application connects RDS, the environmental values must be set and the configure must be written in config/database.yml.
 ```
-eb setenv RDS_DB_NAME=ebdb
-eb setenv RDS_USERNAME=***********
-eb setenv RDS_PASSWORD=***********
-eb setenv RDS_HOSTNAME=***********.rds.amazonaws.com
-eb setenv RDS_PORT=****
+eb setenv RDS_DB_NAME=ebdb RDS_USERNAME=*********** RDS_PASSWORD=*********** RDS_HOSTNAME=***********.rds.amazonaws.com RDS_PORT=****
 ```
 ```
 production:
