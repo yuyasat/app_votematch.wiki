@@ -1,4 +1,4 @@
-### Set AWS IAM configure
+### Set AWS IAM configure -> [More Info](http://www.task-notes.com/entry/20141026/1414322858)
 ```
 $ aws configure
 AWS Access Key ID [None]: *********
