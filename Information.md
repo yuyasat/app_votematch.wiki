@@ -1,5 +1,6 @@
 ## Deployed
-- [Heroku](https://yourvotes.herokuapp.com/)
+- [AWS](https://yourvotes.jp)(Production)
+- [Heroku](https://yourvotes.herokuapp.com/)(Sandbox)
 
 ## Thanks
 ### Frontend
